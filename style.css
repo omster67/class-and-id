@@ -1,0 +1,48 @@
+@font-face{
+  font-family: myFont;
+  src: url(ThisAppeal-FreeDemo.ttf)
+}
+
+p{
+  font-family: myFont;
+}
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: Tahoma, san-serif;
+}
+
+.little{
+  width: 100px;
+}
+
+#big{
+  width: 500px;
+}
+
+.part1{
+  color: blue;
+  
+}
+
+.part2{
+  color: red;
+} 
+
+.part3{
+  color: green;
+}
+
+.important{
+  border-style: solid;
+  border-width: 5px;
+  border-color: purple;
+}
+
+.highlight{
+  background-color:yellow;
+}
